@@ -1,7 +1,7 @@
 {
     "name": "english6-backend",
     "version": "1.0.0",
-    "description": "英语六级词汇练习后端",
+    "description": "CET-6 English vocabulary practice backend",
     "main": "server.js",
     "scripts": {
         "start": "node server.js"
